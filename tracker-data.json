@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T21:43:59Z",
+  "generated_at": "2026-11-29T22:12:17Z",
   "generated_at_label": "Nov 29, 2026",
   "counts": {
-    "done": 19,
+    "done": 20,
     "part": 36,
-    "miss": 134,
+    "miss": 133,
     "togo": 2,
     "block": 0,
     "later": 1,
@@ -94,8 +94,10 @@
           "when": "Nov 29"
         },
         {
-          "status": "miss",
-          "name": "Build a website, app or game from a request"
+          "status": "done",
+          "name": "Build a website, app or game from a request",
+          "note": "DONE Nov 29: Milan built a complete website from a WhatsApp brief, end to end. The Larkmoor site (index + about pages, stylesheet, interaction script) was built by the code worker's brain engine in the sandbox, judged by the repository's acceptance check: failed before, passed after — all 20 checks green on an independent reconstruction. Job code-e83b578b59: 4 files, +388 lines, 1 paid call, 6.5578 cents. The first attempt failed with no change because both brain replies hit the 4096 output-token cap; the cap was raised to 16384 the same day (per-job worst case 118 cents, daily ceiling unchanged) and the retry completed in one call. The site is kept as a patch on the machine.",
+          "when": "Nov 29"
         },
         {
           "status": "miss",
@@ -114,7 +116,7 @@
         {
           "status": "part",
           "name": "Dogfooding — as soon as Milan’s code worker passes the sandbox isolation proof and the engine verify-gate, real (non-self) coding tasks route through Milan’s own agents under Claude/Muse review; results feed self-training, overseers verify quality on every task. Milan’s lane never edits Milan’s own code.",
-          "note": "Engine verify-gate MET Nov 29: the sandbox isolation proof passed and the real brain engine completed its first end-to-end job (check failed before, passed after, cost settled from the door ledger). Dogfooding proper — real (non-self) coding tasks routed through Milan's own agents under review — starts next; results feed self-training. Milan's lane never edits Milan's own code."
+          "note": "First real dogfooding task completed and verified Nov 29: the Larkmoor website build (a non-self project) routed through Milan's own code worker under Muse review — acceptance failed before, passed after, quality verified against the machine record and an independent reconstruction. The job's results-only record is the training datum. Routing real tasks this way is now the standing pattern; Milan's work on its own code follows the gated self-change path."
         }
       ]
     },
