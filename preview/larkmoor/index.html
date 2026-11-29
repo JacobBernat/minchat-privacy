@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Larkmoor | Premium Print-on-Demand Apparel</title>
+<meta name="description" content="Larkmoor makes soft, durable, made-to-order apparel printed with original artwork inspired by moorland and sky.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Main navigation">
+    <a class="logo" href="index.html">Larkmoor</a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="#newsletter">Newsletter</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <p class="eyebrow">Made to order. Never overstocked.</p>
+      <h1>Apparel with the calm of the moor.</h1>
+      <p class="hero-text">Larkmoor prints original artwork on premium organic cotton and recycled blends, one piece at a time, so every order is made just for you.</p>
+      <a class="button" href="#shop">Shop the range</a>
+      <a class="button button-ghost" href="about.html">Read about Larkmoor</a>
+    </div>
+  </section>
+
+  <section class="collections" id="collections">
+    <h2>Collections</h2>
+    <p class="section-intro">Three small collections, each drawn from the landscape around our studio.</p>
+    <div class="collection-grid">
+      <article class="collection">
+        <h3>Heather &amp; Dusk</h3>
+        <p>Muted purples and warm clay tones, printed on heavyweight tees and hoodies.</p>
+      </article>
+      <article class="collection">
+        <h3>Lark Song</h3>
+        <p>Hand-drawn birds and wildflowers in fine linework across totes and crewnecks.</p>
+      </article>
+      <article class="collection">
+        <h3>Peat &amp; Stone</h3>
+        <p>Earthy, graphic prints in deep browns and creams for everyday layering.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="shop" id="shop">
+    <h2>Featured pieces</h2>
+    <p class="section-intro">Every item is printed after you order, using water-based inks.</p>
+    <div class="product-grid">
+      <article class="product-card">
+        <div class="product-image swatch-clay" role="img" aria-label="Clay coloured tee"></div>
+        <h3 class="product-name">Heather Dusk Tee</h3>
+        <p class="product-desc">Organic cotton, relaxed fit, soft-hand print.</p>
+        <p class="price">$34</p>
+        <button class="add-btn" data-name="Heather Dusk Tee">Add to bag</button>
+      </article>
+      <article class="product-card">
+        <div class="product-image swatch-sage" role="img" aria-label="Sage coloured hoodie"></div>
+        <h3 class="product-name">Lark Song Hoodie</h3>
+        <p class="product-desc">Brushed fleece interior with embroidered-look linework.</p>
+        <p class="price">$68</p>
+        <button class="add-btn" data-name="Lark Song Hoodie">Add to bag</button>
+      </article>
+      <article class="product-card">
+        <div class="product-image swatch-sand" role="img" aria-label="Sand coloured tote"></div>
+        <h3 class="product-name">Moorland Tote</h3>
+        <p class="product-desc">Sturdy canvas tote with a reinforced base and inner pocket.</p>
+        <p class="price">$26</p>
+        <button class="add-btn" data-name="Moorland Tote">Add to bag</button>
+      </article>
+      <article class="product-card">
+        <div class="product-image swatch-peat" role="img" aria-label="Brown crewneck"></div>
+        <h3 class="product-name">Peat Crewneck</h3>
+        <p class="product-desc">Midweight recycled blend sweatshirt with a stone graphic.</p>
+        <p class="price">$54</p>
+        <button class="add-btn" data-name="Peat Crewneck">Add to bag</button>
+      </article>
+    </div>
+    <p class="bag-status" id="bag-status" aria-live="polite">Your bag is empty.</p>
+  </section>
+
+  <section class="story" id="story">
+    <div class="story-inner">
+      <h2>Our story</h2>
+      <p>Larkmoor began as a sketchbook of walks across open moorland: larks rising at dawn, heather turning purple, stone walls fading into mist. We wanted to wear those moments, but not at the cost of piles of unsold stock.</p>
+      <p>So we chose print-on-demand. Each garment is made only when someone orders it, which means less waste, fairer production and designs that can stay in the range for as long as people love them.</p>
+      <a class="button" href="about.html">More about Larkmoor</a>
+    </div>
+  </section>
+
+  <section class="newsletter" id="newsletter">
+    <h2>Join the Larkmoor letter</h2>
+    <p class="section-intro">New drops, studio notes and early access, once a month.</p>
+    <form class="signup" id="signup">
+      <label for="email">Email address</label>
+      <input type="email" id="email" name="email" required>
+      <button type="submit" class="button">Subscribe</button>
+    </form>
+    <p class="signup-message" id="signup-message" aria-live="polite"></p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p class="footer-brand">Larkmoor</p>
+  <ul class="footer-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="#collections">Collections</a></li>
+    <li><a href="#newsletter">Newsletter</a></li>
+  </ul>
+  <p class="copyright">&copy; 2025 Larkmoor. Printed on demand, made with care.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
