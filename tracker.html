@@ -86,6 +86,7 @@
   <div class="stats" id="stats"></div>
   <div class="bar" id="bar"></div>
   <div class="pctline" id="pctline"></div>
+  <div id="waves"></div>
   <div class="filters" id="filters"></div>
   <div id="sections"></div>
   <div id="err"></div>
@@ -144,6 +145,19 @@ function render(){
     h += '</section>';
   });
   document.getElementById("sections").innerHTML = h || '<div class="err">No items with this status.</div>';
+  var wv = "";
+  if(DATA.waves && DATA.waves.length){
+    wv = '<section><h2><span>W · The waves — parts coming in, and who looks after each</span><span class="sc">not counted in the 192</span></h2>';
+    DATA.waves.forEach(function(w){
+      wv += '<div class="irow"><span class="chip '+w.status+'">'+LABELS[w.status]+'</span>' +
+            '<div class="txt">'+esc(w.name) +
+            (w.owner ? '<span class="note"><b>Looked after by:</b> '+esc(w.owner)+'</span>' : '') +
+            (w.note ? '<span class="note">'+esc(w.note)+'</span>' : '') + '</div>' +
+            (w.when ? '<span class="tgt"><span class="tchip">'+esc(w.when)+'</span></span>' : '') + '</div>';
+    });
+    wv += '</section>';
+  }
+  document.getElementById("waves").innerHTML = wv;
 }
 fetch("tracker-data.json", {cache:"no-store"})
   .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
