@@ -121,7 +121,8 @@ function render(){
     '<div class="b-miss" style="width:'+w(C.miss)+'%"></div><div class="b-togo" style="width:'+w(C.togo)+'%"></div>' +
     '<div class="b-other" style="width:'+w(other)+'%"></div>';
   document.getElementById("pctline").textContent =
-    pctDone + "% complete (done counts full, partly counts half) · " + C.done + " of " + C.total + " fully done";
+    pctDone + "% complete (done counts full, partly counts half) · " + C.done + " of " + C.total + " fully done" +
+    (DATA.built_not_live ? " · Built & tested, not yet live: " + DATA.built_not_live.count : "");
   var f = '<button data-f="all" class="'+(FILTER==="all"?"on":"")+'">All <span class="cnt">'+C.total+'</span></button>';
   ORDER.forEach(function(k){
     f += '<button data-f="'+k+'" class="'+(FILTER===k?"on":"")+'">'+LABELS[k]+' <span class="cnt">'+C[k]+'</span></button>';

@@ -1184,5 +1184,15 @@
    "when": "Next",
    "note": "The engine is Goose: chosen Dec 3 and proven the same evening on the two trial tasks. Since then the build-ins have landed as finished, test-verified bundles in our own code: the Goose engine wiring (built on its own branch, independent review passed, ships switched OFF, not yet installed); the safety layer (trust adapter, 86/86 tests, cleared for wiring) plus the bridge bundle (36/36) supplying its message marking and job ids, with the safety-wiring bundle now building the join; the memory ledger (89/89); the browser adapter (119/119, against stand-ins \u2014 real-vendor finishing runbook written); the eval harness (51/51, 48-task bank encoded) plus the re-trial execution pack (built and simulated, hard stop ~$157); and the best-of image stack (79 passed, 0 failed). A cross-check of the bundles against each other (Dec 4) found 24 interface mismatches, 5 blocking \u2014 every one has a named fix already fed into the wiring lanes. The install itself changed shape on the machine reads: the base layer was already installed Dec 1 and the live relay serves two brains (Haiku and Sonnet), so Goose will be MERGED onto the live files, never written over them; the install bundle (core-d172) is being built on the live files, hash-verified at every step. At the live per-call worst case (29.4912\u00a2) the engine gets 9 reserved calls per job inside the 276\u00a2 ceiling \u2014 stated plainly, per Claude's recommendation. Still owed after the install: the machine-side finishing (browser vendor fit, real OCR/Typst runs, one smoke call per image door), the P5 key step in the owner's own hands, and the end-to-end proofs (pack drafted, $4.48 ceiling) before the WhatsApp hold can lift."
   }
- ]
+ ],
+ "built_not_live": {
+  "count": 5,
+  "items": [
+   "Role separation (authority-in-context)",
+   "Data-retention schedule + deletion-propagation acceptance test",
+   "Quantified launch gates",
+   "Knows you \u2014 your life, people, preferences",
+   "Multi-site errands end-to-end"
+  ]
+ }
 }
