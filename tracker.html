@@ -158,7 +158,7 @@ function render(){
     wv += '</section>';
   }
   if(DATA.waves && DATA.waves.length){
-    wv = '<section><h2><span>W · The waves — parts coming in, and who looks after each</span><span class="sc">not counted in the 192</span></h2>';
+    wv += '<section><h2><span>W · The waves — parts coming in, and who looks after each</span><span class="sc">not counted in the 192</span></h2>';
     DATA.waves.forEach(function(w){
       wv += '<div class="irow"><span class="chip '+w.status+'">'+LABELS[w.status]+'</span>' +
             '<div class="txt">'+esc(w.name) +

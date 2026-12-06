@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T02:47:00Z",
+ "generated_at": "2026-12-06T04:58:00Z",
  "generated_at_label": "Dec 5, 2026",
  "counts": {
   "done": 25,
@@ -1196,7 +1196,7 @@
   ]
  },
  "landed": {
-  "count": 17,
+  "count": 23,
   "items": [
    {
     "name": "Two-factor (OTP) extraction",
@@ -1265,6 +1265,30 @@
    {
     "name": "Gateway timeout + re-trial machine facts",
     "note": "R7b settled: the run timeout is agents.defaults.timeoutSeconds, unset today (48-hour default). Day-0 reads complete: door services, spend-counter path and field, the Fable model pin, and a healthy live score sheet."
+   },
+   {
+    "name": "Stirling-PDF service wrapper",
+    "note": "Built in our own code against Stirling's published API (no code copied — the operations are not separable); merge, split, rotate and extract-text behind a loopback service; 19 of 19 handling tests passed against stand-ins; secret-scan clean. Machine step still owed: an MIT-only build on the VM and one real job per operation."
+   },
+   {
+    "name": "Crawl4AI adapter draft (Grok)",
+    "note": "Complete single-file adapter draft: library mode on Milan's live browser session, two-crawl cap, 60-second timeout, telemetry off, status-instead-of-raising error contract, and a memory budget for the 4 GB box. Ready to build into our tree."
+   },
+   {
+    "name": "Image benchmark bank (Gemini)",
+    "note": "18 blind best-of prompts — 8 exact-text cards (English and Hebrew), 6 product shots, 4 logos including a native-SVG test — with OCR read-back rules, a blind judging protocol and a scoring rule that turns results into per-kind routing picks. One full run projects at about $7 at reported prices."
+   },
+   {
+    "name": "Speech-door measurement checklist (Gemini)",
+    "note": "The 4-step install gate for the local Hebrew speech door as an executable checklist — memory ceiling, latency, blind parity on 20 owner notes, concurrency and crash drill — with pass numbers, failure actions, and ten gaps flagged for a shared 4 GB box."
+   },
+   {
+    "name": "VERITY records for five new models (ChatGPT)",
+    "note": "Full catalog records for the Hebrew speech-in and speech-out models and the three image picks; provider claims, verified configuration and Milan evidence kept separate; every Milan performance figure marked unverified and nothing routed until a blind evaluation runs."
+   },
+   {
+    "name": "Flip-evidence review (ChatGPT)",
+    "note": "For each of the five built-not-live capabilities: the exact flip event, the evidence artifact a reviewer can re-inspect, and the weakest point to probe. Rule confirmed: a flip needs a live event, a dated artifact, and a negative test."
    }
   ]
  }
