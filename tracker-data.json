@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T04:58:00Z",
- "generated_at_label": "Dec 5, 2026",
+ "generated_at": "2026-12-06T06:55:40.000Z",
+ "generated_at_label": "Dec 6, 2026",
  "counts": {
   "done": 25,
   "part": 37,
@@ -1196,7 +1196,7 @@
   ]
  },
  "landed": {
-  "count": 23,
+  "count": 44,
   "items": [
    {
     "name": "Two-factor (OTP) extraction",
@@ -1289,6 +1289,90 @@
    {
     "name": "Flip-evidence review (ChatGPT)",
     "note": "For each of the five built-not-live capabilities: the exact flip event, the evidence artifact a reviewer can re-inspect, and the weakest point to probe. Rule confirmed: a flip needs a live event, a dated artifact, and a negative test."
+   },
+   {
+    "name": "Zmanim service — built and tested (Muse)",
+    "note": "The Shabbos-gate times service built in our own tree: 13 of 13 tests pass, and the build caught two real defects in the KosherZmanim library itself (its constructor ignores the date passed to it; its date-setting can answer with the next day's times). Both worked around and pinned by regression tests. Awaiting install on the machine."
+   },
+   {
+    "name": "Crawl4AI page-reading adapter — built (Muse)",
+    "note": "The web-page reader built against the real library: 15 tests pass locally, the two-pages-at-once cap is proven by instrumentation, and blocked pages and bad addresses return named results instead of crashing. Public-page and live-door checks run on the machine."
+   },
+   {
+    "name": "Pre-router prototype — built (Muse)",
+    "note": "Routes simple messages without a paid call. Held-out test: all 15 phrasings identified correctly and zero of 8 authority-type messages would skip the checker. The build also proved the design's confidence threshold too strict — recalibration from real shadow data is a recorded step before any kind goes live."
+   },
+   {
+    "name": "Re-trial Phase 1 package (Claude)",
+    "note": "The Fable / Haiku / Sonnet head-to-head package: four review rounds, final pass APPROVE, with a temporary Sonnet door so the trial never touches the live code door's budget. Hash-verified and queued on the machine."
+   },
+   {
+    "name": "Ledger file-mode fix — mem-modes1 (Claude)",
+    "note": "The memory ledger now creates its own folders 0700 and files 0600 instead of relying on the parent folder. Bundle hash-verified; installing on the machine ahead of the memory cutover."
+   },
+   {
+    "name": "Runner own-account design + rulings (Claude + Muse)",
+    "note": "Stage (a) design for giving the task runner its own account: twelve design points ruled on by the operator, including the bridge-relay model route (one token holder) and fixed-query-only reads of the bridge databases. Build underway as core-d180."
+   },
+   {
+    "name": "Launch-gate run design (ChatGPT)",
+    "note": "How the launch gate actually runs: a 120-task bank, a blind-graded sample of 60, a $5 hard cap, and verdict rules that force INCONCLUSIVE below the minimum sample instead of a charitable pass."
+   },
+   {
+    "name": "Launch-gate task bank (ChatGPT)",
+    "note": "The 120 fresh tasks for the launch gate, modelled on small-shop owner work, synthetic and public scenarios only, with sealed grading keys. The coordinator saves and hashes the bank file before any sampling."
+   },
+   {
+    "name": "Proof Pack v2.1 (ChatGPT)",
+    "note": "The six-proof pack rewritten under the results-only evidence rule: hashes, door counters and independent-verifier verdicts instead of stored content; one prompt per proof; retest costs count against the $4.4771 ceiling."
+   },
+   {
+    "name": "VERITY daily verification-pass design (ChatGPT)",
+    "note": "15 free, read-only checks across all catalog records (identity, lifecycle, pricing, capability, policy), with drift handling that freezes routing for the affected kind and never clears a flag automatically."
+   },
+   {
+    "name": "Image benchmark harness (Muse)",
+    "note": "The runner and scorer for the image best-of: 52 mock generations in the dry run, both planted defects (a misspelling, stray text) caught and the offending routes demoted. Rankings require a 100% exact-text pass or report no clear winner."
+   },
+   {
+    "name": "Image judging pack (Gemini)",
+    "note": "The blind-grading kit for the benchmark: sealed answer key, shuffled judge sheets, verbatim judge instructions, and the unblinding and scoring procedure."
+   },
+   {
+    "name": "MedGemma 2 VERITY record (Gemini)",
+    "note": "Catalog record for Google's medical model: status WATCH, do-not-route. It does not fit the 4 GB server (its smallest checkpoint needs ~4–5 GB active memory), and no Hebrew evaluation exists."
+   },
+   {
+    "name": "Image price verification + TO-CONFIRM doc reads (Gemini + Muse)",
+    "note": "Every price and API fact for the four new image doors read first-hand from the providers' own pages: 58 items checked, 37 confirmed, 16 contradicted (including a retired Qwen model and a wrong Ideogram request shape). The benchmark was re-priced to $3.50 and approved by the owner on Dec 6."
+   },
+   {
+    "name": "KosherZmanim licence resolution (Grok)",
+    "note": "Settled from primary sources: the published npm package declares LGPL-3.0, which governs Milan's use — dynamically linked, unmodified, licence text shipped, tarball hash recorded after install."
+   },
+   {
+    "name": "Multi-site errand proof-plan (Grok)",
+    "note": "Three real public no-login errands with exact prompts, pass evidence and safe-failure rules, plus the dedicated-worker egress proof (the machine's exit address must match on every run)."
+   },
+   {
+    "name": "Playwright MCP driver draft (Grok)",
+    "note": "Milan's own browser adapter stays the contract; Playwright MCP drives underneath it with a strict tool allow-list — its code-running tools are denied by name and never fall back."
+   },
+   {
+    "name": "Hebrew voice supervisor spec (Grok)",
+    "note": "Load-on-demand design for the Hebrew voice stack on the 4 GB server: one side warm at a time, swap rules, cold-start budgets, and a hard rule that both sides warm at once is never allowed."
+   },
+   {
+    "name": "Front-door reopening checklist (Grok)",
+    "note": "The eight gates, in order, that must all be signed before Milan's WhatsApp hold lifts permanently — each with its proof artifact, its signer, and the automatic triggers that re-impose the hold in the first live hour."
+   },
+   {
+    "name": "Backup restore-drill procedure (Grok)",
+    "note": "The quarterly drill for the restic + Backblaze B2 backups: restore into isolation, verify every store, record the recovery time. A failed drill means the backups are treated as unproven until a drill passes."
+   },
+   {
+    "name": "Watch-filter test plan (Grok)",
+    "note": "The test matrix for the new watch filters (ignoring / only / without / only-when-it-says), including the rule that an older component meeting a v2 watch file pauses those watches and never guesses."
    }
   ]
  }
