@@ -122,7 +122,8 @@ function render(){
     '<div class="b-other" style="width:'+w(other)+'%"></div>';
   document.getElementById("pctline").textContent =
     pctDone + "% complete (done counts full, partly counts half) · " + C.done + " of " + C.total + " fully done" +
-    (DATA.built_not_live ? " · Built & tested, not yet live: " + DATA.built_not_live.count : "");
+    (DATA.built_not_live ? " · Built & tested, not yet live: " + DATA.built_not_live.count : "") +
+    (DATA.landed ? " · Landed & verified, awaiting install: " + DATA.landed.count : "");
   var f = '<button data-f="all" class="'+(FILTER==="all"?"on":"")+'">All <span class="cnt">'+C.total+'</span></button>';
   ORDER.forEach(function(k){
     f += '<button data-f="'+k+'" class="'+(FILTER===k?"on":"")+'">'+LABELS[k]+' <span class="cnt">'+C[k]+'</span></button>';
@@ -147,6 +148,15 @@ function render(){
   });
   document.getElementById("sections").innerHTML = h || '<div class="err">No items with this status.</div>';
   var wv = "";
+  if(DATA.landed && DATA.landed.items && DATA.landed.items.length){
+    wv += '<section><h2><span>L · Landed — built & verified, awaiting install</span><span class="sc">not counted in the 192 · installs run in batches</span></h2>';
+    DATA.landed.items.forEach(function(it){
+      wv += '<div class="irow"><span class="chip part">landed</span>' +
+            '<div class="txt">'+esc(it.name) +
+            (it.note ? '<span class="note">'+esc(it.note)+'</span>' : '') + '</div></div>';
+    });
+    wv += '</section>';
+  }
   if(DATA.waves && DATA.waves.length){
     wv = '<section><h2><span>W · The waves — parts coming in, and who looks after each</span><span class="sc">not counted in the 192</span></h2>';
     DATA.waves.forEach(function(w){

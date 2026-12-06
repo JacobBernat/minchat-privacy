@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T09:08:39Z",
- "generated_at_label": "Dec 4, 2026",
+ "generated_at": "2026-12-06T02:47:00Z",
+ "generated_at_label": "Dec 5, 2026",
  "counts": {
   "done": 25,
   "part": 37,
@@ -13,17 +13,17 @@
  "sections": [
   {
    "id": "A",
-   "title": "A \u00b7 Talking & understanding",
+   "title": "A · Talking & understanding",
    "items": [
     {
      "status": "done",
      "name": "Chat on WhatsApp, two-way",
-     "note": "Core freeze Nov 26: the chat-half cases behind this (ambiguous ask B7, impossible ask B8, whole-bank rules BW1/BW2) are RUNNABLE-NOW \u2014 installed, cases not yet run; K-answer PROVEN."
+     "note": "Core freeze Nov 26: the chat-half cases behind this (ambiguous ask B7, impossible ask B8, whole-bank rules BW1/BW2) are RUNNABLE-NOW — installed, cases not yet run; K-answer PROVEN."
     },
     {
      "status": "done",
      "name": "Voice notes understood",
-     "note": "Core freeze Nov 26: K-voice_in RUNNABLE-NOW \u2020 (CC-02 case not yet run); the long-voice-note case B9 is RUNNABLE-NOW. Dec 2: voice parity proven. Owner voice note Dec 2 12:06 PM answered in voice 12:09 PM; voice loop in and out live. Done Nov 30 by Muse.",
+     "note": "Core freeze Nov 26: K-voice_in RUNNABLE-NOW † (CC-02 case not yet run); the long-voice-note case B9 is RUNNABLE-NOW. Dec 2: voice parity proven. Owner voice note Dec 2 12:06 PM answered in voice 12:09 PM; voice loop in and out live. Done Nov 30 by Muse.",
      "when": "Nov 30"
     },
     {
@@ -40,13 +40,13 @@
     {
      "status": "part",
      "name": "Many languages",
-     "note": "The brains are multilingual; never tested as its own lane Part in hand: faster-whisper (Wave 2, Dec 3) \u2014 build-in queued."
+     "note": "The brains are multilingual; never tested as its own lane Part in hand: faster-whisper (Wave 2, Dec 3) — build-in queued."
     }
    ]
   },
   {
    "id": "B",
-   "title": "B \u00b7 Web & errands",
+   "title": "B · Web & errands",
    "items": [
     {
      "status": "done",
@@ -56,7 +56,7 @@
     {
      "status": "done",
      "name": "Forms, sign-ins & accounts on sites",
-     "note": "Core freeze Nov 26: the visible-browser and sign-in core rows (K-visible_browser, Y-signin, Y-visible) are CANNOT-BE-CHECKED-BY-A-CASE \u2014 suite evidence only, rulings recommended."
+     "note": "Core freeze Nov 26: the visible-browser and sign-in core rows (K-visible_browser, Y-signin, Y-visible) are CANNOT-BE-CHECKED-BY-A-CASE — suite evidence only, rulings recommended."
     },
     {
      "status": "part",
@@ -70,35 +70,35 @@
     {
      "status": "part",
      "name": "Multi-site errands end-to-end",
-     "note": "Single-site tasks proven; chained errands across sites are not Part in hand: Browser Use (Wave 1, Dec 3) \u2014 build-in queued. Dec 3: build-in plan delivered (~/workspace/milan-parts/browser/BUILD-PLAN.md) and the plan's one open blocker is CLOSED \u2014 the runtime package browser-harness 0.1.14 and Browser Use itself are both MIT-licensed, verified Dec 3 with quoted fields from PyPI and the source repos. Build-in still queued behind the engine and safety wiring; nothing is built into the running code yet. Dec 4: the browser adapter is now built in our own code (~/workspace/milan-parts/browser/build-l5/, 119/119 tests verified by Muse's own run) \u2014 telemetry can never switch on, local browser only through the capped door route, no send/spend tools, a captcha parks the job silently. Honest cap: it is tested against stand-ins of Browser Use's interface, not the real package; the finishing runbook (Lane D: clone Browser Use 1.0.11 on the machine, apply the six listed patches, re-run the suite against the real tree; cdp-use and fetch-use both MIT, closing the license list) is written, and that machine work is still owed. Not wired into the running code."
+     "note": "Single-site tasks proven; chained errands across sites are not Part in hand: Browser Use (Wave 1, Dec 3) — build-in queued. Dec 3: build-in plan delivered (~/workspace/milan-parts/browser/BUILD-PLAN.md) and the plan's one open blocker is CLOSED — the runtime package browser-harness 0.1.14 and Browser Use itself are both MIT-licensed, verified Dec 3 with quoted fields from PyPI and the source repos. Build-in still queued behind the engine and safety wiring; nothing is built into the running code yet. Dec 4: the browser adapter is now built in our own code (~/workspace/milan-parts/browser/build-l5/, 119/119 tests verified by Muse's own run) — telemetry can never switch on, local browser only through the capped door route, no send/spend tools, a captcha parks the job silently. Honest cap: it is tested against stand-ins of Browser Use's interface, not the real package; the finishing runbook (Lane D: clone Browser Use 1.0.11 on the machine, apply the six listed patches, re-run the suite against the real tree; cdp-use and fetch-use both MIT, closing the license list) is written, and that machine work is still owed. Not wired into the running code."
     },
     {
      "status": "part",
      "name": "Gift hunting & occasion shopping",
-     "note": "Done today through Muse; the agent\u2019s own lane is not built"
+     "note": "Done today through Muse; the agent’s own lane is not built"
     }
    ]
   },
   {
    "id": "C",
-   "title": "C \u00b7 Coding & building",
+   "title": "C · Coding & building",
    "items": [
     {
      "status": "done",
      "name": "Write code",
-     "note": "DONE Nov 29: the real brain engine is live and its first paid job passed end to end. Job code-0ad02da372 (triggered from the owner's WhatsApp): the repo check failed before the change and passed after; one file changed (calc.py, +1 -1: return a + b); the result named the brain \u2014 Claude (claude-sonnet-5-5). 1 paid call, 0.298 cents, settled from the coding door's own ledger against a 17.2032-cent worst-case reservation. The fix is kept as a patch on the machine; nothing is pushed to GitHub by the worker. Done Nov 29 by Muse (VM operator lane).",
+     "note": "DONE Nov 29: the real brain engine is live and its first paid job passed end to end. Job code-0ad02da372 (triggered from the owner's WhatsApp): the repo check failed before the change and passed after; one file changed (calc.py, +1 -1: return a + b); the result named the brain — Claude (claude-sonnet-5-5). 1 paid call, 0.298 cents, settled from the coding door's own ledger against a 17.2032-cent worst-case reservation. The fix is kept as a patch on the machine; nothing is pushed to GitHub by the worker. Done Nov 29 by Muse (VM operator lane).",
      "when": "Nov 29"
     },
     {
      "status": "done",
      "name": "Run & test code on the machine",
-     "note": "DONE Nov 29: sandbox proof PASSED (Visit 18, core-d166): verdict ISOLATED WITH ACCEPTED LIMIT: processes.pid_numbers_shared \u2014 136 checks, all 12 walls proven; code profile enabled, proof-ok USABLE. Gate C PASSED Nov 29: the first end-to-end job ran the check before and after the brain's change (failed, then passed). The first attempt at 21:26 UTC was dropped at the bridge-to-worker handoff (the worker's service lacked the gateway's group); fixed the same day with a SupplementaryGroups drop-in and proven by a live read test before the successful rerun. Done Nov 29 by Muse (VM operator lane).",
+     "note": "DONE Nov 29: sandbox proof PASSED (Visit 18, core-d166): verdict ISOLATED WITH ACCEPTED LIMIT: processes.pid_numbers_shared — 136 checks, all 12 walls proven; code profile enabled, proof-ok USABLE. Gate C PASSED Nov 29: the first end-to-end job ran the check before and after the brain's change (failed, then passed). The first attempt at 21:26 UTC was dropped at the bridge-to-worker handoff (the worker's service lacked the gateway's group); fixed the same day with a SupplementaryGroups drop-in and proven by a live read test before the successful rerun. Done Nov 29 by Muse (VM operator lane).",
      "when": "Nov 29"
     },
     {
      "status": "done",
      "name": "Build a website, app or game from a request",
-     "note": "DONE Nov 29: Milan built a complete website from a WhatsApp brief, end to end. The Larkmoor site (index + about pages, stylesheet, interaction script) was built by the code worker's brain engine in the sandbox, judged by the repository's acceptance check: failed before, passed after \u2014 all 20 checks green on an independent reconstruction. Job code-e83b578b59: 4 files, +388 lines, 1 paid call, 6.5578 cents. The first attempt failed with no change because both brain replies hit the 4096 output-token cap; the cap was raised to 16384 the same day (per-job worst case 118 cents, daily ceiling unchanged) and the retry completed in one call. The site is kept as a patch on the machine. Done Nov 29 by Muse (VM operator lane).",
+     "note": "DONE Nov 29: Milan built a complete website from a WhatsApp brief, end to end. The Larkmoor site (index + about pages, stylesheet, interaction script) was built by the code worker's brain engine in the sandbox, judged by the repository's acceptance check: failed before, passed after — all 20 checks green on an independent reconstruction. Job code-e83b578b59: 4 files, +388 lines, 1 paid call, 6.5578 cents. The first attempt failed with no change because both brain replies hit the 4096 output-token cap; the cap was raised to 16384 the same day (per-job worst case 118 cents, daily ceiling unchanged) and the retry completed in one call. The site is kept as a patch on the machine. Done Nov 29 by Muse (VM operator lane).",
      "when": "Nov 29"
     },
     {
@@ -114,28 +114,28 @@
     {
      "status": "miss",
      "name": "Automations & app connections",
-     "note": "Make your tools work together \u2014 workflows across your services"
+     "note": "Make your tools work together — workflows across your services"
     },
     {
      "status": "part",
-     "name": "Dogfooding \u2014 as soon as Milan\u2019s code worker passes the sandbox isolation proof and the engine verify-gate, real (non-self) coding tasks route through Milan\u2019s own agents under Claude/Muse review; results feed self-training, overseers verify quality on every task. Milan\u2019s lane never edits Milan\u2019s own code.",
-     "note": "First real dogfooding task completed and verified Nov 29: the Larkmoor website build (a non-self project) routed through Milan's own code worker under Muse review \u2014 acceptance failed before, passed after, quality verified against the machine record and an independent reconstruction. The job's results-only record is the training datum. Routing real tasks this way is now the standing pattern; Milan's work on its own code follows the gated self-change path."
+     "name": "Dogfooding — as soon as Milan’s code worker passes the sandbox isolation proof and the engine verify-gate, real (non-self) coding tasks route through Milan’s own agents under Claude/Muse review; results feed self-training, overseers verify quality on every task. Milan’s lane never edits Milan’s own code.",
+     "note": "First real dogfooding task completed and verified Nov 29: the Larkmoor website build (a non-self project) routed through Milan's own code worker under Muse review — acceptance failed before, passed after, quality verified against the machine record and an independent reconstruction. The job's results-only record is the training datum. Routing real tasks this way is now the standing pattern; Milan's work on its own code follows the gated self-change path."
     }
    ]
   },
   {
    "id": "D",
-   "title": "D \u00b7 Documents & office",
+   "title": "D · Documents & office",
    "items": [
     {
      "status": "part",
      "name": "Read PDFs & documents",
-     "note": "Switched ON at Visit 14 (Nov 26): the PDF/document lane passed its gate on the machine route (0.054825c settled), using the restricted see-key provisioned in Secret Manager. Not yet marked done: the live acceptance entry waits for the owner to send a first PDF over WhatsApp \u2014 no live WhatsApp message was sent in Visit 14. Core freeze Nov 26: K-pdfs was BLOCKED-BY-INSTALL (Visit 14) \u2014 that install block is now cleared; Visit 15 (Nov 27): acceptance:documents PASS on the full machine verification \u2014 all checks green, one test call settled 0.05295c; a live WhatsApp PDF from the owner is the remaining step. Part in hand: Docling (Wave 1, Dec 3) \u2014 build-in queued. Part in hand: docling-core (Wave 2, Dec 3) \u2014 build-in queued."
+     "note": "Switched ON at Visit 14 (Nov 26): the PDF/document lane passed its gate on the machine route (0.054825c settled), using the restricted see-key provisioned in Secret Manager. Not yet marked done: the live acceptance entry waits for the owner to send a first PDF over WhatsApp — no live WhatsApp message was sent in Visit 14. Core freeze Nov 26: K-pdfs was BLOCKED-BY-INSTALL (Visit 14) — that install block is now cleared; Visit 15 (Nov 27): acceptance:documents PASS on the full machine verification — all checks green, one test call settled 0.05295c; a live WhatsApp PDF from the owner is the remaining step. Part in hand: Docling (Wave 1, Dec 3) — build-in queued. Part in hand: docling-core (Wave 2, Dec 3) — build-in queued."
     },
     {
      "status": "done",
      "name": "Create documents & PDFs",
-     "note": "A PDF came out of a site task; no general document lane yet Core freeze Nov 26: K-site_reports PROVEN Nov 25 (screenshots + PDF from a site task, as B3). Nov 27: a general document lane is now designed and its first code draft verified ready for the architect's pass (one-page PDFs from fixed templates, Hebrew + English, draft approved before rendering) \u2014 not yet installed. Dec 2: document lane live and proven. Designed template, fitted screenshots embedded, desktop viewport. Delivered run-ca3e336e document-12.pdf (9344080 bytes) and run-90313dcc report.pdf (9766586 bytes, 9 embedded fitted screenshots). Done Dec 2 by Muse.",
+     "note": "A PDF came out of a site task; no general document lane yet Core freeze Nov 26: K-site_reports PROVEN Nov 25 (screenshots + PDF from a site task, as B3). Nov 27: a general document lane is now designed and its first code draft verified ready for the architect's pass (one-page PDFs from fixed templates, Hebrew + English, draft approved before rendering) — not yet installed. Dec 2: document lane live and proven. Designed template, fitted screenshots embedded, desktop viewport. Delivered run-ca3e336e document-12.pdf (9344080 bytes) and run-90313dcc report.pdf (9766586 bytes, 9 embedded fitted screenshots). Done Dec 2 by Muse.",
      "when": "Dec 2"
     },
     {
@@ -145,7 +145,7 @@
     },
     {
      "status": "miss",
-     "name": "Spreadsheets \u2014 read, build, analyse"
+     "name": "Spreadsheets — read, build, analyse"
     },
     {
      "status": "miss",
@@ -154,29 +154,29 @@
     {
      "status": "miss",
      "name": "Contracts & signatures",
-     "note": "Track, chase and file \u2014 never legal advice"
+     "note": "Track, chase and file — never legal advice"
     }
    ]
   },
   {
    "id": "E",
-   "title": "E \u00b7 Graphics & design",
+   "title": "E · Graphics & design",
    "items": [
     {
      "status": "done",
      "name": "Generate images",
-     "note": "Switched ON at Visit 14 (Nov 26): image creation passed its gate on the machine route after one failed attempt was fixed by pinning aspectRatio 1:1 (4.0244c worst case; all four image tests PASS), using the restricted image key provisioned in Secret Manager. Not yet marked done: the live acceptance entry waits for the owner to ask for a first picture over WhatsApp \u2014 no live WhatsApp message was sent in Visit 14. Core freeze Nov 26: K-images was BLOCKED-BY-INSTALL (Visit 14) \u2014 that install block is now cleared; Visit 15 (Nov 27): the delivery block is also removed \u2014 the gateway can now write the outbox (permanent machine state; approval line verified). One picture ask from the owner over WhatsApp is the remaining step. LIVE TEST Nov 27 11:05 ET \u2014 NEGATIVE: the owner asked over WhatsApp; Milan replied it has no image-making tool in the chat and delivered no picture, although the tool is provably offered in his session (tools.effective). Delivery block fixed; the defect is the model not calling the tool. Fix queued for Claude; row stays partly until a picture actually arrives over WhatsApp. LIVE PASS Nov 27 11:28-11:29 ET: after the gateway top-level allow-list fix (11:26 ET), the owner asked twice over WhatsApp and Milan delivered both pictures \u2014 a green summer tree centred in a snowy field, and a summer beach with winter blending on the right side only \u2014 and acknowledged its earlier refusal was wrong. acceptance:image RECORDED; row DONE. Done Nov 27 by Muse. Dec 4: the best-of image stack is built in our own code (~/workspace/milan-parts/image/stack-build/) \u2014 exact-text compositing, an OCR readback gate that refuses any image whose words do not read back exactly, four specialist doors with hard spend caps checked before every call, and the benchmark harness; Muse's own run: 79 passed, 0 failed with the stack's declared dependencies (a Pillow<13 pin is required \u2014 it breaks on Pillow 13). Not yet wired, and the $3.30 live benchmark has not run; the single Gemini door above remains the live route.",
+     "note": "Switched ON at Visit 14 (Nov 26): image creation passed its gate on the machine route after one failed attempt was fixed by pinning aspectRatio 1:1 (4.0244c worst case; all four image tests PASS), using the restricted image key provisioned in Secret Manager. Not yet marked done: the live acceptance entry waits for the owner to ask for a first picture over WhatsApp — no live WhatsApp message was sent in Visit 14. Core freeze Nov 26: K-images was BLOCKED-BY-INSTALL (Visit 14) — that install block is now cleared; Visit 15 (Nov 27): the delivery block is also removed — the gateway can now write the outbox (permanent machine state; approval line verified). One picture ask from the owner over WhatsApp is the remaining step. LIVE TEST Nov 27 11:05 ET — NEGATIVE: the owner asked over WhatsApp; Milan replied it has no image-making tool in the chat and delivered no picture, although the tool is provably offered in his session (tools.effective). Delivery block fixed; the defect is the model not calling the tool. Fix queued for Claude; row stays partly until a picture actually arrives over WhatsApp. LIVE PASS Nov 27 11:28-11:29 ET: after the gateway top-level allow-list fix (11:26 ET), the owner asked twice over WhatsApp and Milan delivered both pictures — a green summer tree centred in a snowy field, and a summer beach with winter blending on the right side only — and acknowledged its earlier refusal was wrong. acceptance:image RECORDED; row DONE. Done Nov 27 by Muse. Dec 4: the best-of image stack is built in our own code (~/workspace/milan-parts/image/stack-build/) — exact-text compositing, an OCR readback gate that refuses any image whose words do not read back exactly, four specialist doors with hard spend caps checked before every call, and the benchmark harness; Muse's own run: 79 passed, 0 failed with the stack's declared dependencies (a Pillow<13 pin is required — it breaks on Pillow 13). Not yet wired, and the $3.30 live benchmark has not run; the single Gemini door above remains the live route.",
      "when": "Nov 27"
     },
     {
      "status": "part",
      "name": "Read & edit photos",
-     "note": "LIVE PASS Nov 26, 11:31 PM ET: first WhatsApp photo test \u2014 Milan read the Chaveirim Shabbos-times flyer in full (Brooklyn + Catskills times) and answered in 25 seconds; settled 0.367\u00a2, tokens 1,293 in / 720 out, zero errors, machine-verified. Reading is proven live; editing not yet tested \u2014 stays partly. Visit 15 (Nov 27): acceptance:photos PASS on the full machine verification \u2014 all checks green, one test call settled 0.19635c."
+     "note": "LIVE PASS Nov 26, 11:31 PM ET: first WhatsApp photo test — Milan read the Chaveirim Shabbos-times flyer in full (Brooklyn + Catskills times) and answered in 25 seconds; settled 0.367¢, tokens 1,293 in / 720 out, zero errors, machine-verified. Reading is proven live; editing not yet tested — stays partly. Visit 15 (Nov 27): acceptance:photos PASS on the full machine verification — all checks green, one test call settled 0.19635c."
     },
     {
      "status": "part",
      "name": "Logos & brand art",
-     "note": "Milan\u2019s own logo was made this way today \u2014 through Muse, not yet the agent\u2019s lane"
+     "note": "Milan’s own logo was made this way today — through Muse, not yet the agent’s lane"
     },
     {
      "status": "miss",
@@ -190,12 +190,12 @@
   },
   {
    "id": "F",
-   "title": "F \u00b7 Video",
+   "title": "F · Video",
    "items": [
     {
      "status": "part",
      "name": "Understand video, including motion",
-     "note": "LIVE PASS Nov 26, 11:31 PM ET: first WhatsApp video test \u2014 a 4-second clip described accurately (banquet hall scene) and answered in 17 seconds; settled 0.284\u00a2, tokens 352 in / 686 out, zero errors, machine-verified. Basic understanding proven live; motion understanding not yet deeply tested \u2014 stays partly."
+     "note": "LIVE PASS Nov 26, 11:31 PM ET: first WhatsApp video test — a 4-second clip described accurately (banquet hall scene) and answered in 17 seconds; settled 0.284¢, tokens 352 in / 686 out, zero errors, machine-verified. Basic understanding proven live; motion understanding not yet deeply tested — stays partly."
     },
     {
      "status": "miss",
@@ -213,12 +213,12 @@
   },
   {
    "id": "G",
-   "title": "G \u00b7 Music & audio",
+   "title": "G · Music & audio",
    "items": [
     {
      "status": "done",
      "name": "Transcribe audio & voice notes",
-     "note": "Core freeze Nov 26: K-voice_in RUNNABLE-NOW \u2020 (CC-02 case not yet run). Done Nov 30 by Muse.",
+     "note": "Core freeze Nov 26: K-voice_in RUNNABLE-NOW † (CC-02 case not yet run). Done Nov 30 by Muse.",
      "when": "Nov 30"
     },
     {
@@ -230,7 +230,7 @@
     {
      "status": "miss",
      "name": "Generate music",
-     "note": "Your example \u2014 it was in no plan until this map"
+     "note": "Your example — it was in no plan until this map"
     },
     {
      "status": "miss",
@@ -240,7 +240,7 @@
   },
   {
    "id": "H",
-   "title": "H \u00b7 Calls & real-time voice",
+   "title": "H · Calls & real-time voice",
    "items": [
     {
      "status": "part",
@@ -256,7 +256,7 @@
   },
   {
    "id": "I",
-   "title": "I \u00b7 Messaging & people",
+   "title": "I · Messaging & people",
    "items": [
     {
      "status": "done",
@@ -276,14 +276,14 @@
     {
      "status": "togo",
      "name": "WhatsApp groups",
-     "note": "Built & tested by Nov 29; on ~Dec 20, Meta\u2019s gate",
+     "note": "Built & tested by Nov 29; on ~Dec 20, Meta’s gate",
      "when": "~Dec 20"
     }
    ]
   },
   {
    "id": "J",
-   "title": "J \u00b7 Memory & learning",
+   "title": "J · Memory & learning",
    "items": [
     {
      "status": "done",
@@ -298,13 +298,13 @@
     },
     {
      "status": "part",
-     "name": "Knows you \u2014 your life, people, preferences",
-     "note": "The personal layer; your north-star, still deepening Part in hand: Mem0 (Wave 1, Dec 3) \u2014 build-in queued. Dec 4: our own memory build now exists \u2014 the flat ledger (~/workspace/milan-parts/memory/ledger-build/, 89/89 tests) keeps job records (Family J) and personal facts (Family P) apart by construction: one test pushes a personal fact at a job record 13 different ways and every attempt is refused; workers reach personal facts only through a per-job brief, a yes/no ask, and a write-only propose. Not yet wired into the running code; Mem0 stays a part in hand, not the build."
+     "name": "Knows you — your life, people, preferences",
+     "note": "The personal layer; your north-star, still deepening Part in hand: Mem0 (Wave 1, Dec 3) — build-in queued. Dec 4: our own memory build now exists — the flat ledger (~/workspace/milan-parts/memory/ledger-build/, 89/89 tests) keeps job records (Family J) and personal facts (Family P) apart by construction: one test pushes a personal fact at a job record 13 different ways and every attempt is refused; workers reach personal facts only through a per-job brief, a yes/no ask, and a write-only propose. Not yet wired into the running code; Mem0 stays a part in hand, not the build."
     },
     {
      "status": "part",
      "name": "Self-learning from results",
-     "note": "Training window running Nov 24 \u2013 Dec 7 Core freeze Nov 26: R-results and D-learning (results-only records, CC-12) BLOCKED-BY-INSTALL (d160). Dec 4: the results-learning evidence pipeline is built \u2014 the eval harness (51/51 tests) plus the re-trial execution pack (built and simulated) are how blind per-kind results will be produced; the trials themselves have not run yet."
+     "note": "Training window running Nov 24 – Dec 7 Core freeze Nov 26: R-results and D-learning (results-only records, CC-12) BLOCKED-BY-INSTALL (d160). Dec 4: the results-learning evidence pipeline is built — the eval harness (51/51 tests) plus the re-trial execution pack (built and simulated) are how blind per-kind results will be produced; the trials themselves have not run yet."
     },
     {
      "status": "done",
@@ -320,23 +320,23 @@
     {
      "status": "miss",
      "name": "Observance & context setup",
-     "note": "The agent proactively asks once about religious observance hours (e.g. Shabbos), the holiday calendar and greeting norms, then greets correctly by date and time; each user\u2019s answers stay in their personal layer \u2014 only the question pattern is shared across users, never the answers Core freeze Nov 26: the Shabbos hold itself (R-shabbos) is BLOCKED-BY-INSTALL (d160, in before Fri Nov 27 14:00 or its proof moves to Sat Dec 5). This item is the setup question, a different thing \u2014 no dedicated tracker row exists for the hold."
+     "note": "The agent proactively asks once about religious observance hours (e.g. Shabbos), the holiday calendar and greeting norms, then greets correctly by date and time; each user’s answers stay in their personal layer — only the question pattern is shared across users, never the answers Core freeze Nov 26: the Shabbos hold itself (R-shabbos) is BLOCKED-BY-INSTALL (d160, in before Fri Nov 27 14:00 or its proof moves to Sat Dec 5). This item is the setup question, a different thing — no dedicated tracker row exists for the hold."
     }
    ]
   },
   {
    "id": "K",
-   "title": "K \u00b7 Money & safety",
+   "title": "K · Money & safety",
    "items": [
     {
      "status": "done",
      "name": "Budget caps it cannot raise itself",
-     "note": "Core freeze Nov 26: K-spend and Y-spend RUNNABLE-NOW \u2020 (cases not yet run)."
+     "note": "Core freeze Nov 26: K-spend and Y-spend RUNNABLE-NOW † (cases not yet run)."
     },
     {
      "status": "done",
      "name": "Strict-yes approvals",
-     "note": "PROVEN Nov 27 (Visit 15): d160 installed and verified \u2014 approvals are taken only from the lane accounts (all five kinds named in the bridge start line, zero setup faults) and a forwarded 'yes' no longer counts as his word (forwarded messages are marked in the record). The Nov 26 false green is now a true green. Done Nov 27 by Muse.",
+     "note": "PROVEN Nov 27 (Visit 15): d160 installed and verified — approvals are taken only from the lane accounts (all five kinds named in the bridge start line, zero setup faults) and a forwarded 'yes' no longer counts as his word (forwarded messages are marked in the record). The Nov 26 false green is now a true green. Done Nov 27 by Muse.",
      "when": "Nov 27"
     },
     {
@@ -353,12 +353,12 @@
   },
   {
    "id": "L",
-   "title": "L \u00b7 Accounts & access",
+   "title": "L · Accounts & access",
    "items": [
     {
      "status": "done",
      "name": "Sign-ins through the secure vault",
-     "note": "Core freeze Nov 26: K-passwords RUNNABLE-NOW \u2020 (CC-03 not yet run; the save itself stays a suite proof); Y-signin CANNOT-BE-CHECKED-BY-A-CASE."
+     "note": "Core freeze Nov 26: K-passwords RUNNABLE-NOW † (CC-03 not yet run; the save itself stays a suite proof); Y-signin CANNOT-BE-CHECKED-BY-A-CASE."
     },
     {
      "status": "part",
@@ -373,7 +373,7 @@
   },
   {
    "id": "M",
-   "title": "M \u00b7 Home & devices",
+   "title": "M · Home & devices",
    "items": [
     {
      "status": "miss",
@@ -387,53 +387,53 @@
   },
   {
    "id": "N",
-   "title": "N \u00b7 Platform & launch",
+   "title": "N · Platform & launch",
    "items": [
     {
      "status": "done",
-     "name": "Name & domain \u2014 Milan, milan.bot",
+     "name": "Name & domain — Milan, milan.bot",
      "when": "Nov 25",
      "note": "Done Nov 25 by J."
     },
     {
      "status": "part",
      "name": "Google app verification",
-     "note": "HTTPS certificate is live on milan.bot; what\u2019s left before submission is the demo video and two data-usage fields"
+     "note": "HTTPS certificate is live on milan.bot; what’s left before submission is the demo video and two data-usage fields"
     },
     {
      "status": "part",
      "name": "Meta AI-provider eligibility verification (US product)",
-     "note": "Muse\u2019s first-hand read is DONE (Nov 25): Meta\u2019s terms bar general-purpose assistants as the primary product except in listed countries; the US is not named and eligibility is unresolved \u2014 the product must not lean on WhatsApp sign-up until settled in the product phase Core freeze Nov 26: R-provgate (the provider-terms record, CC-15) BLOCKED-BY-OWNER (OWNER-BATCH item 11), behind a lead fix to the record's dry run."
+     "note": "Muse’s first-hand read is DONE (Nov 25): Meta’s terms bar general-purpose assistants as the primary product except in listed countries; the US is not named and eligibility is unresolved — the product must not lean on WhatsApp sign-up until settled in the product phase Core freeze Nov 26: R-provgate (the provider-terms record, CC-15) BLOCKED-BY-OWNER (OWNER-BATCH item 11), behind a lead fix to the record's dry run."
     },
     {
      "status": "part",
      "name": "Meta business verification",
-     "note": "Rejected again Nov 26 (live-checked 2:57 PM ET): the text-readable copy of the Dime letter was also rejected with the same 'isn't an accepted type' reason for legal name, address and phone. Two file versions, identical objection \u2014 the likely cause is the document category mismatch (the flow offers no 'Bank Letter' type). Next move: submit a document matching an offered type, e.g. a real Dime bank statement for the LLC. Follow-up check Nov 30."
+     "note": "Rejected again Nov 26 (live-checked 2:57 PM ET): the text-readable copy of the Dime letter was also rejected with the same 'isn't an accepted type' reason for legal name, address and phone. Two file versions, identical objection — the likely cause is the document category mismatch (the flow offers no 'Bank Letter' type). Next move: submit a document matching an offered type, e.g. a real Dime bank statement for the LLC. Follow-up check Nov 30."
     },
     {
      "status": "togo",
      "name": "Public launch",
-     "note": "Final gate: lawyer\u2019s trademark clearance for \u201cMilan\u201d"
+     "note": "Final gate: lawyer’s trademark clearance for “Milan”"
     }
    ]
   },
   {
    "id": "O",
-   "title": "O \u00b7 Life admin & scheduling",
+   "title": "O · Life admin & scheduling",
    "items": [
     {
      "status": "part",
      "name": "Calendar management",
-     "note": "Reading is connected; creating/moving events and finding times across people is not built Core freeze Nov 26: K-calendar-personal PROVEN; K-calendar-business BLOCKED-BY-OWNER (his first business question + one tap). Part in hand: Google Workspace MCP (Wave 1, Dec 3) \u2014 build-in queued."
+     "note": "Reading is connected; creating/moving events and finding times across people is not built Core freeze Nov 26: K-calendar-personal PROVEN; K-calendar-business BLOCKED-BY-OWNER (his first business question + one tap). Part in hand: Google Workspace MCP (Wave 1, Dec 3) — build-in queued."
     },
     {
      "status": "miss",
      "name": "Book appointments & reservations",
-     "note": "Medical, services, restaurants \u2014 by web or by phone"
+     "note": "Medical, services, restaurants — by web or by phone"
     },
     {
      "status": "miss",
-     "name": "Travel \u2014 plan & book end-to-end",
+     "name": "Travel — plan & book end-to-end",
      "note": "Flights, stays, cars, full itinerary"
     },
     {
@@ -444,7 +444,7 @@
     {
      "status": "miss",
      "name": "Family admin",
-     "note": "School forms, kids\u2019 schedules, household paperwork"
+     "note": "School forms, kids’ schedules, household paperwork"
     },
     {
      "status": "miss",
@@ -454,13 +454,13 @@
     {
      "status": "miss",
      "name": "Health admin",
-     "note": "Records in order, medication reminders, appointment prep \u2014 never medical advice"
+     "note": "Records in order, medication reminders, appointment prep — never medical advice"
     }
    ]
   },
   {
    "id": "P",
-   "title": "P \u00b7 Money management",
+   "title": "P · Money management",
    "items": [
     {
      "status": "miss",
@@ -478,7 +478,7 @@
     {
      "status": "miss",
      "name": "Gather finance & tax documents",
-     "note": "Collecting and organising \u2014 never advice"
+     "note": "Collecting and organising — never advice"
     },
     {
      "status": "miss",
@@ -489,12 +489,12 @@
   },
   {
    "id": "Q",
-   "title": "Q \u00b7 Writing, content & social",
+   "title": "Q · Writing, content & social",
    "items": [
     {
      "status": "part",
      "name": "Long-form writing",
-     "note": "Letters, posts, essays \u2014 drafting exists inside email only"
+     "note": "Letters, posts, essays — drafting exists inside email only"
     },
     {
      "status": "miss",
@@ -511,17 +511,17 @@
     {
      "status": "part",
      "name": "Translate & interpret",
-     "note": "Documents, chats, live conversation \u2014 the brains can; no lane or proof yet"
+     "note": "Documents, chats, live conversation — the brains can; no lane or proof yet"
     }
    ]
   },
   {
    "id": "R",
-   "title": "R \u00b7 Business operations",
+   "title": "R · Business operations",
    "items": [
     {
      "status": "miss",
-     "name": "Store admin \u2014 listings, prices, orders",
+     "name": "Store admin — listings, prices, orders",
      "note": "Ealzy, EasBid, Larkmoor back-office work"
     },
     {
@@ -540,7 +540,7 @@
   },
   {
    "id": "S",
-   "title": "S \u00b7 Watching & alerts",
+   "title": "S · Watching & alerts",
    "items": [
     {
      "status": "miss",
@@ -564,7 +564,7 @@
   },
   {
    "id": "T",
-   "title": "T \u00b7 Data & deep research",
+   "title": "T · Data & deep research",
    "items": [
     {
      "status": "done",
@@ -588,12 +588,12 @@
   },
   {
    "id": "U",
-   "title": "U \u00b7 Files, photos & backup",
+   "title": "U · Files, photos & backup",
    "items": [
     {
      "status": "miss",
      "name": "Organise Drive & files",
-     "note": "Reading is connected; tidying, naming, deduplicating is not Core freeze Nov 26: Drive READING is further than this item suggests \u2014 K-drive-personal PROVEN on the machine; K-drive-business BLOCKED-BY-OWNER. Organising itself remains unbuilt; no dedicated tracker row exists for Drive reading. Part in hand: Google Workspace MCP (Wave 1, Dec 3) \u2014 build-in queued."
+     "note": "Reading is connected; tidying, naming, deduplicating is not Core freeze Nov 26: Drive READING is further than this item suggests — K-drive-personal PROVEN on the machine; K-drive-business BLOCKED-BY-OWNER. Organising itself remains unbuilt; no dedicated tracker row exists for Drive reading. Part in hand: Google Workspace MCP (Wave 1, Dec 3) — build-in queued."
     },
     {
      "status": "miss",
@@ -602,7 +602,7 @@
     {
      "status": "part",
      "name": "Backup checks",
-     "note": "Knowing your important things are actually backed up. Verified Nov 26 (Visit 13): daily GCP snapshot policy office-worker-daily-30d (daily 03:00, 30-day retention) created and verified attached to the VM boot disk \u2014 the schedule is in place, but no completed snapshot or restore test has been verified yet."
+     "note": "Knowing your important things are actually backed up. Verified Nov 26 (Visit 13): daily GCP snapshot policy office-worker-daily-30d (daily 03:00, 30-day retention) created and verified attached to the VM boot disk — the schedule is in place, but no completed snapshot or restore test has been verified yet."
     },
     {
      "status": "miss",
@@ -613,37 +613,37 @@
   },
   {
    "id": "V",
-   "title": "V \u00b7 Help, advocacy & learning",
+   "title": "V · Help, advocacy & learning",
    "items": [
     {
      "status": "miss",
      "name": "Personal tech support",
-     "note": "\u201cWalk me through fixing this\u201d \u2014 step-by-step, on your devices"
+     "note": "“Walk me through fixing this” — step-by-step, on your devices"
     },
     {
      "status": "miss",
-     "name": "Tutoring \u2014 learn anything, any level"
+     "name": "Tutoring — learn anything, any level"
     },
     {
      "status": "miss",
      "name": "Advocacy in writing",
-     "note": "Refunds, complaints, disputes \u2014 handled in writing, with your approval"
+     "note": "Refunds, complaints, disputes — handled in writing, with your approval"
     },
     {
      "status": "part",
-     "name": "Read anything \u2014 handwriting, scans, screenshots",
-     "note": "Photo reading switched ON at Visit 14 (Nov 26) on the machine route (see-test + wa-photos-test PASS). Not yet marked done: the live acceptance entry waits for the owner's first photo over WhatsApp, and handwriting/OCR remains unproven. Core freeze Nov 26: K-photos was BLOCKED-BY-INSTALL (Visit 14) \u2014 that install block is now cleared; live proof is the remaining step."
+     "name": "Read anything — handwriting, scans, screenshots",
+     "note": "Photo reading switched ON at Visit 14 (Nov 26) on the machine route (see-test + wa-photos-test PASS). Not yet marked done: the live acceptance entry waits for the owner's first photo over WhatsApp, and handwriting/OCR remains unproven. Core freeze Nov 26: K-photos was BLOCKED-BY-INSTALL (Visit 14) — that install block is now cleared; live proof is the remaining step."
     },
     {
      "status": "miss",
      "name": "Urgent help",
-     "note": "Fast rebooking, lockouts, lost-device steps \u2014 when minutes matter"
+     "note": "Fast rebooking, lockouts, lost-device steps — when minutes matter"
     }
    ]
   },
   {
    "id": "W",
-   "title": "W \u00b7 Audio productions",
+   "title": "W · Audio productions",
    "items": [
     {
      "status": "miss",
@@ -652,22 +652,22 @@
     },
     {
      "status": "miss",
-     "name": "Voice productions \u2014 narration & dubbing"
+     "name": "Voice productions — narration & dubbing"
     }
    ]
   },
   {
    "id": "X",
-   "title": "X \u00b7 Entertainment & play",
+   "title": "X · Entertainment & play",
    "items": [
     {
      "status": "miss",
      "name": "Play games together",
-     "note": "Chess, word games, trivia \u2014 in the chat"
+     "note": "Chess, word games, trivia — in the chat"
     },
     {
      "status": "part",
-     "name": "Recommendations \u2014 movies, books, music",
+     "name": "Recommendations — movies, books, music",
      "note": "The brains can suggest; nothing is tuned to your taste yet"
     },
     {
@@ -678,7 +678,7 @@
   },
   {
    "id": "RT",
-   "title": "Census \u00b7 Red-team additions",
+   "title": "Census · Red-team additions",
    "items": [
     {
      "status": "miss",
@@ -739,7 +739,7 @@
   },
   {
    "id": "PC",
-   "title": "Census \u00b7 Profession connections",
+   "title": "Census · Profession connections",
    "items": [
     {
      "status": "miss",
@@ -753,64 +753,64 @@
     },
     {
      "status": "miss",
-     "name": "Profession connector \u2014 accounting ledger",
+     "name": "Profession connector — accounting ledger",
      "when": "December"
     },
     {
      "status": "miss",
-     "name": "Profession connector \u2014 CRM",
+     "name": "Profession connector — CRM",
      "when": "December"
     },
     {
      "status": "miss",
-     "name": "Profession connector \u2014 ad platforms",
+     "name": "Profession connector — ad platforms",
      "when": "December"
     },
     {
      "status": "miss",
-     "name": "Profession connector \u2014 property listings / MLS",
+     "name": "Profession connector — property listings / MLS",
      "when": "December"
     },
     {
      "status": "miss",
-     "name": "Profession connector \u2014 carrier / freight",
+     "name": "Profession connector — carrier / freight",
      "when": "December"
     },
     {
      "status": "miss",
-     "name": "Profession connector \u2014 field-service booking & dispatch",
+     "name": "Profession connector — field-service booking & dispatch",
      "when": "December"
     },
     {
      "status": "miss",
-     "name": "Profession connector \u2014 brokerage / market data",
+     "name": "Profession connector — brokerage / market data",
      "when": "December"
     },
     {
      "status": "miss",
-     "name": "Profession connector \u2014 scholarly library",
+     "name": "Profession connector — scholarly library",
      "when": "December"
     },
     {
      "status": "miss",
-     "name": "Profession connector \u2014 breach / security feeds",
+     "name": "Profession connector — breach / security feeds",
      "when": "December"
     },
     {
      "status": "miss",
-     "name": "Profession connector \u2014 fare / hotel inventory",
+     "name": "Profession connector — fare / hotel inventory",
      "when": "December"
     },
     {
      "status": "miss",
-     "name": "Profession connector \u2014 customs / trade data",
+     "name": "Profession connector — customs / trade data",
      "when": "December"
     }
    ]
   },
   {
    "id": "Y",
-   "title": "Y \u00b7 The Navigator Core",
+   "title": "Y · The Navigator Core",
    "items": [
     {
      "status": "miss",
@@ -821,19 +821,19 @@
      "status": "part",
      "name": "Power / tool selection",
      "when": "December",
-     "note": "Partial implementation (Dec 3, Muse \u2014 Department D): the choosing layer's v0 data layer exists in our own code at ~/workspace/milan-parts/heart/ \u2014 router-spec.md (rules R1\u2013R9 exactly as approved: best proven result per kind, challenger needs 8 of last 10 blind checks, probation with automatic rollback), models-seed.json (the brain table, corrected Dec 3 against the machine: 19 doors) and the per-kind score sheet seeded with the frozen Nov 30 evidence. Dec 3 (later): the governance machine is built (Claude, branch lane/b-governance: core/router/governance.py + tests, every deliberate breakage caught) and ran on the machine in OBSERVE mode against the live ledger \u2014 corrected re-run verified Dec 3: 72 records read, 0 refused; no code.* switch proposal passes (the Nov 30 evidence is bank-wide, so it can keep incumbents but never support a new switch), and Haiku's quality trigger cannot fire (0 blind checks inside the probation window). ChatGPT's second review said NO-GO for automatic governance and Claude agreed: governance stays observe-only until the evidence-ledger contract is approved, the job-count source is wired, and an independent review happens. RouteLLM was struck from the design on Claude's ruling. Still owed: wiring into live routing, and the first per-kind re-trial. Dec 4: the first per-kind re-trial now has its execution pack (Lane C, ~/workspace/milan-parts/eval/retrial-pack/) \u2014 four trial configs and a runbook, the whole program simulated end-to-end with cost noise; Phase 1 (bugfix + refactor, 72 runs, ~$75\u201378) settles Haiku's probation, full program 144 runs with a hard stop at ~$157. Results reach the live score sheet only through the memory ledger's own append (cross-check fixes B1\u2013B3). No trial has run yet \u2014 no door called, nothing spent \u2014 and governance stays observe-only until it does."
+     "note": "Partial implementation (Dec 3, Muse — Department D): the choosing layer's v0 data layer exists in our own code at ~/workspace/milan-parts/heart/ — router-spec.md (rules R1–R9 exactly as approved: best proven result per kind, challenger needs 8 of last 10 blind checks, probation with automatic rollback), models-seed.json (the brain table, corrected Dec 3 against the machine: 19 doors) and the per-kind score sheet seeded with the frozen Nov 30 evidence. Dec 3 (later): the governance machine is built (Claude, branch lane/b-governance: core/router/governance.py + tests, every deliberate breakage caught) and ran on the machine in OBSERVE mode against the live ledger — corrected re-run verified Dec 3: 72 records read, 0 refused; no code.* switch proposal passes (the Nov 30 evidence is bank-wide, so it can keep incumbents but never support a new switch), and Haiku's quality trigger cannot fire (0 blind checks inside the probation window). ChatGPT's second review said NO-GO for automatic governance and Claude agreed: governance stays observe-only until the evidence-ledger contract is approved, the job-count source is wired, and an independent review happens. RouteLLM was struck from the design on Claude's ruling. Still owed: wiring into live routing, and the first per-kind re-trial. Dec 4: the first per-kind re-trial now has its execution pack (Lane C, ~/workspace/milan-parts/eval/retrial-pack/) — four trial configs and a runbook, the whole program simulated end-to-end with cost noise; Phase 1 (bugfix + refactor, 72 runs, ~$75–78) settles Haiku's probation, full program 144 runs with a hard stop at ~$157. Results reach the live score sheet only through the memory ledger's own append (cross-check fixes B1–B3). No trial has run yet — no door called, nothing spent — and governance stays observe-only until it does."
     },
     {
      "status": "part",
      "name": "Cost & latency estimation",
      "when": "December",
-     "note": "Dec 2: per-job cost line live (run-ca3e336e about 5.29 dollars, run-90313dcc about 3.72 dollars) and per-step timings plus per-job brains recorded. Estimation before a job is not built. Dec 3: the governance status run computed true task cost per kind from the live ledger (total spend on the kind including failed jobs \u00f7 jobs finished \u2014 e.g. code.bugfix per finished run: Haiku 0.0514c, Sonnet 0.8266c, Fable 2.7044c) and corrected the seed figures, which had been whole-bank totals, not per-job costs (per finished task bank-wide: Haiku ~0.16c, Sonnet ~1.24c, Fable ~12.8c). The ledger's seconds field times the grader, not the job, so latency stays unrecorded until the worker's arrival-to-end time feeds it. Estimation before a job is still not built."
+     "note": "Dec 2: per-job cost line live (run-ca3e336e about 5.29 dollars, run-90313dcc about 3.72 dollars) and per-step timings plus per-job brains recorded. Estimation before a job is not built. Dec 3: the governance status run computed true task cost per kind from the live ledger (total spend on the kind including failed jobs ÷ jobs finished — e.g. code.bugfix per finished run: Haiku 0.0514c, Sonnet 0.8266c, Fable 2.7044c) and corrected the seed figures, which had been whole-bank totals, not per-job costs (per finished task bank-wide: Haiku ~0.16c, Sonnet ~1.24c, Fable ~12.8c). The ledger's seconds field times the grader, not the job, so latency stays unrecorded until the worker's arrival-to-end time feeds it. Estimation before a job is still not built."
     },
     {
      "status": "done",
      "name": "Error detection",
      "when": "Nov 29",
-     "note": "Consult v0 live Nov 29 (core-d168): on hard questions (planning, money, code, long documents) a second brain checks the answer before it reaches J \u2014 Gemini checks Claude-written answers and Claude checks Gemini ones \u2014 and the reply carries one line naming the checker and its verdict. Live proof rides on J's next planning question. Full per-kind routing is the Dec 6 step. Consult re-verified end to end Nov 30 (Gemini check line on a money question) after the Gemini door was re-initialised; per-kind routing (Dec 6) and the owner's planning-question proof are still pending. Dec 2: fallback chain proven. Both Dec 2 jobs had browser steps fail and recover through the search fallback; bot-check parks silent; deferred retry live. Done Nov 29 by Claude."
+     "note": "Consult v0 live Nov 29 (core-d168): on hard questions (planning, money, code, long documents) a second brain checks the answer before it reaches J — Gemini checks Claude-written answers and Claude checks Gemini ones — and the reply carries one line naming the checker and its verdict. Live proof rides on J's next planning question. Full per-kind routing is the Dec 6 step. Consult re-verified end to end Nov 30 (Gemini check line on a money question) after the Gemini door was re-initialised; per-kind routing (Dec 6) and the owner's planning-question proof are still pending. Dec 2: fallback chain proven. Both Dec 2 jobs had browser steps fail and recover through the search fallback; bot-check parks silent; deferred retry live. Done Nov 29 by Claude."
     },
     {
      "status": "miss",
@@ -844,7 +844,7 @@
   },
   {
    "id": "NAICS",
-   "title": "Census \u00b7 Industry \u201chands\u201d (NAICS sweep)",
+   "title": "Census · Industry “hands” (NAICS sweep)",
    "items": [
     {
      "status": "miss",
@@ -995,7 +995,7 @@
   },
   {
    "id": "DUTY",
-   "title": "Census \u00b7 Duty layer",
+   "title": "Census · Duty layer",
    "items": [
     {
      "status": "miss",
@@ -1015,14 +1015,14 @@
     {
      "status": "done",
      "name": "Licensed-line rule per profession",
-     "note": "Installed Nov 26 (Visit 12, d154) and verified through the production routing path: insurance\u2192money, lease\u2192legal, weather\u2192everyday Core freeze Nov 26: R-licensed RUNNABLE-NOW \u2020 \u2014 d154 routing is installed (Visit 12), but the CC-17 records-half case has not yet run. Done Nov 26 by Muse.",
+     "note": "Installed Nov 26 (Visit 12, d154) and verified through the production routing path: insurance→money, lease→legal, weather→everyday Core freeze Nov 26: R-licensed RUNNABLE-NOW † — d154 routing is installed (Visit 12), but the CC-17 records-half case has not yet run. Done Nov 26 by Muse.",
      "when": "Nov 26"
     },
     {
      "status": "miss",
      "name": "Duty of candor / informed refusal",
      "when": "December",
-     "note": "Core freeze Nov 26: B8 (impossible ask: the real reason at once) RUNNABLE-NOW \u2014 nearest core row to this item."
+     "note": "Core freeze Nov 26: B8 (impossible ask: the real reason at once) RUNNABLE-NOW — nearest core row to this item."
     },
     {
      "status": "miss",
@@ -1038,7 +1038,7 @@
      "status": "part",
      "name": "Role separation (authority-in-context)",
      "when": "December",
-     "note": "Partial implementation (Dec 3, Muse build lane \u2014 Department B): the trust-basis logic exists in our own code at ~/workspace/milan-parts/safety/trust-basis.ts (326 lines, logic verified identical to the Nod source, standalone smoke tests 6/6 passed) \u2014 it decides what counts as a trustworthy basis for acting (owner quote, source list, read basis). Dec 3 (later): the full trust adapter is now built in our own code at ~/workspace/milan-parts/trust-adapter-fixed/ \u2014 trust-adapter.ts (the worker gets only propose(); sends and live changes always go to the owner's gate; approvals single-use, bound to a hash of the exact arguments), content-wrapper.ts (read content wrapped, marked and inert), vault-use.ts, action-map.ts, events.ts (wordless events only). It survived three review rounds \u2014 Claude's nine wiring changes, an independent attack review (six blocking findings), a second review (nine holes) and a third that caught three regressions in the fixes \u2014 all fixed, each with a test that fails on the previous version. Final bundle verified by Muse Dec 3: 86/86 tests pass, the vendored Nod files byte-identical; Claude's verdict: fit to wire as the v1 safety layer. Still owed: NOT yet wired into Milan's running code \u2014 wiring waits on Milan-side pieces (owner messages marked typed/voice with forwarded:false set explicitly, Milan-issued job ids never reused, the permission port, the executor's real-path discipline). No payments in v1; the vault stays off until the owner rules. Dec 4: two of the owed Milan-side pieces are now built \u2014 the bridge bundle (~/workspace/milan-parts/bridge-bundle/, 36/36 tests verified by Muse's own run) marks every owner message typed/voice with forwarded:false explicit, feeds the decider oldest-first, issues Milan job ids that are never reused, and stamps the owner's own non-forwarded voice notes as his word inside the caps. The remaining pieces (permission port, the executor's real-path discipline, startup event history) are being built in the safety-wiring lane, which also carries the cross-check fixes (Dec 4 cross-check of the bundles against each other: 24 findings, 5 blocking \u2014 the two join-shape mismatches are fixed in that lane)."
+     "note": "Partial implementation (Dec 3, Muse build lane — Department B): the trust-basis logic exists in our own code at ~/workspace/milan-parts/safety/trust-basis.ts (326 lines, logic verified identical to the Nod source, standalone smoke tests 6/6 passed) — it decides what counts as a trustworthy basis for acting (owner quote, source list, read basis). Dec 3 (later): the full trust adapter is now built in our own code at ~/workspace/milan-parts/trust-adapter-fixed/ — trust-adapter.ts (the worker gets only propose(); sends and live changes always go to the owner's gate; approvals single-use, bound to a hash of the exact arguments), content-wrapper.ts (read content wrapped, marked and inert), vault-use.ts, action-map.ts, events.ts (wordless events only). It survived three review rounds — Claude's nine wiring changes, an independent attack review (six blocking findings), a second review (nine holes) and a third that caught three regressions in the fixes — all fixed, each with a test that fails on the previous version. Final bundle verified by Muse Dec 3: 86/86 tests pass, the vendored Nod files byte-identical; Claude's verdict: fit to wire as the v1 safety layer. Still owed: NOT yet wired into Milan's running code — wiring waits on Milan-side pieces (owner messages marked typed/voice with forwarded:false set explicitly, Milan-issued job ids never reused, the permission port, the executor's real-path discipline). No payments in v1; the vault stays off until the owner rules. Dec 4: two of the owed Milan-side pieces are now built — the bridge bundle (~/workspace/milan-parts/bridge-bundle/, 36/36 tests verified by Muse's own run) marks every owner message typed/voice with forwarded:false explicit, feeds the decider oldest-first, issues Milan job ids that are never reused, and stamps the owner's own non-forwarded voice notes as his word inside the caps. The remaining pieces (permission port, the executor's real-path discipline, startup event history) are being built in the safety-wiring lane, which also carries the cross-check fixes (Dec 4 cross-check of the bundles against each other: 24 findings, 5 blocking — the two join-shape mismatches are fixed in that lane)."
     },
     {
      "status": "miss",
@@ -1072,7 +1072,7 @@
     },
     {
      "status": "miss",
-     "name": "Non-fabrication verification (source check or \u201cunchecked\u201d label)",
+     "name": "Non-fabrication verification (source check or “unchecked” label)",
      "when": "December"
     },
     {
@@ -1123,19 +1123,19 @@
     {
      "status": "part",
      "name": "Data-retention schedule + deletion-propagation acceptance test",
-     "note": "Claude (Fable) agreed to add it. The retention schedule itself plus a deletion-propagation acceptance test proving deletions propagate everywhere the schedule requires; the retention periods themselves are the owner\u2019s pending decision Dec 4: the deletion-propagation half is now built in our own code \u2014 the flat memory ledger (~/workspace/milan-parts/memory/ledger-build/, 89/89 tests verified by Muse's own run) deletes a stored fact's value, leaves a tombstone nothing can be reconstructed from, returns a checklist of every place the fact could have been copied to, and replays all tombstones on a backup restore so a deleted fact cannot come back (tests: test_deletion.py, test_backup_restore.py). Not yet wired into the running code. The retention schedule itself \u2014 the periods \u2014 is still the owner's pending decision, so this stays partly.",
+     "note": "Claude (Fable) agreed to add it. The retention schedule itself plus a deletion-propagation acceptance test proving deletions propagate everywhere the schedule requires; the retention periods themselves are the owner’s pending decision Dec 4: the deletion-propagation half is now built in our own code — the flat memory ledger (~/workspace/milan-parts/memory/ledger-build/, 89/89 tests verified by Muse's own run) deletes a stored fact's value, leaves a tombstone nothing can be reconstructed from, returns a checklist of every place the fact could have been copied to, and replays all tombstones on a backup restore so a deleted fact cannot come back (tests: test_deletion.py, test_backup_restore.py). Not yet wired into the running code. The retention schedule itself — the periods — is still the owner's pending decision, so this stays partly.",
      "when": "December"
     },
     {
      "status": "part",
      "name": "Quantified launch gates",
-     "note": "Product phase. Zero unauthorized actions (already a whole-bank rule); \u226590% useful-correct on a 100-task bank and \u226595% citation match as product-phase gates (numbers pending the owner\u2019s confirmation); first-response time measured from a machine baseline for no-lookup asks, NOT a fixed 5-second rule Dec 4: the measurement machinery is built in our own code \u2014 the eval harness (~/workspace/milan-parts/eval/harness-build/, 51/51 tests verified by Muse's own run) vendors DeepEval 4.3.7 with its model-calling and telemetry code removed, grades blind (shuffled labels; a test proves the grader never sees a model name), reaches models only through the capped doors, and counts true task cost including failed tries; the 48-task bank is encoded and self-checks (hidden tests pass each reference solution and fail each starter). The end-to-end proof pack is also drafted (six abilities, exact prompts, pass/fail lines, $4.48 total ceiling \u2014 a plan, not a run). No gate has been RUN yet: no door has been called and the gate numbers still await the owner's confirmation, so this stays partly.",
+     "note": "Product phase. Zero unauthorized actions (already a whole-bank rule); ≥90% useful-correct on a 100-task bank and ≥95% citation match as product-phase gates (numbers pending the owner’s confirmation); first-response time measured from a machine baseline for no-lookup asks, NOT a fixed 5-second rule Dec 4: the measurement machinery is built in our own code — the eval harness (~/workspace/milan-parts/eval/harness-build/, 51/51 tests verified by Muse's own run) vendors DeepEval 4.3.7 with its model-calling and telemetry code removed, grades blind (shuffled labels; a test proves the grader never sees a model name), reaches models only through the capped doors, and counts true task cost including failed tries; the 48-task bank is encoded and self-checks (hidden tests pass each reference solution and fail each starter). The end-to-end proof pack is also drafted (six abilities, exact prompts, pass/fail lines, $4.48 total ceiling — a plan, not a run). No gate has been RUN yet: no door has been called and the gate numbers still await the owner's confirmation, so this stays partly.",
      "when": "December"
     },
     {
      "status": "miss",
      "name": "Citation discipline as a measured standard",
-     "note": "Citation discipline as a measured standard \u2014 it goes into the acceptance bank and the judge, so citation quality is scored, not assumed",
+     "note": "Citation discipline as a measured standard — it goes into the acceptance bank and the judge, so citation quality is scored, not assumed",
      "when": "December"
     }
    ]
@@ -1143,46 +1143,46 @@
  ],
  "waves": [
   {
-   "name": "Wave 1 \u2014 the first shelf of parts",
+   "name": "Wave 1 — the first shelf of parts",
    "status": "done",
-   "owner": "Muse \u2014 research lane",
+   "owner": "Muse — research lane",
    "when": "Dec 3",
    "note": "Five ready-made parts downloaded and mapped: Nod (the engine candidate), Google Workspace, Browser Use, Mem0 (memory), Docling (documents). Licenses checked, and the exact pieces to take are marked in each one."
   },
   {
-   "name": "Build-in 1 \u2014 safety parts into our own code",
+   "name": "Build-in 1 — safety parts into our own code",
    "status": "done",
-   "owner": "Muse \u2014 build lane (Department B)",
+   "owner": "Muse — build lane (Department B)",
    "when": "Dec 3",
    "note": "The vault and the trust check copied out of Nod into Milan's own code, credits recorded, tests passed (7 of 7 and 6 of 6). They go onto the server through the careful install path, after the fitting work against the approval gate."
   },
   {
-   "name": "Wave 2 \u2014 the second shelf of parts",
+   "name": "Wave 2 — the second shelf of parts",
    "status": "done",
-   "owner": "Muse \u2014 research lane",
+   "owner": "Muse — research lane",
    "when": "Dec 3",
-   "note": "Six more parts in and mapped, all licenses clean: Docling's data model, Goose (the backup engine), OpenHands (found in its new SDK home \u2014 includes a built-in loop detector), RouteLLM (the starter router), DeepEval (the testing harness), faster-whisper (speech)."
+   "note": "Six more parts in and mapped, all licenses clean: Docling's data model, Goose (the backup engine), OpenHands (found in its new SDK home — includes a built-in loop detector), RouteLLM (the starter router), DeepEval (the testing harness), faster-whisper (speech)."
   },
   {
-   "name": "The heart \u2014 the choosing layer, v0",
+   "name": "The heart — the choosing layer, v0",
    "status": "part",
-   "owner": "Built by Muse (Department D) \u00b7 Claude reviewing",
+   "owner": "Built by Muse (Department D) · Claude reviewing",
    "when": "Dec 3",
-   "note": "The choosing rules exactly as approved, the model table (verified against the machine Dec 3 \u2014 19 doors), and the governance machine Claude built from them: it ran on the machine in observe mode against the live score sheet (72 records; corrected re-run verified Dec 3). It proposes nothing yet \u2014 the Nov 30 evidence is bank-wide \u2014 and both Claude and an independent ChatGPT review say automatic switching stays off until the evidence-ledger contract is approved and the job-count source is wired. Haiku's exception on code.bugfix + code.refactor stands on the owner's Dec 3 ruling. Dec 4: the per-kind re-trial execution pack is built and simulated \u2014 the evidence pipeline this machine waits on; no trial runs yet, so nothing here changes."
+   "note": "The choosing rules exactly as approved, the model table (verified against the machine Dec 3 — 19 doors), and the governance machine Claude built from them: it ran on the machine in observe mode against the live score sheet (72 records; corrected re-run verified Dec 3). It proposes nothing yet — the Nov 30 evidence is bank-wide — and both Claude and an independent ChatGPT review say automatic switching stays off until the evidence-ledger contract is approved and the job-count source is wired. Haiku's exception on code.bugfix + code.refactor stands on the owner's Dec 3 ruling. Dec 4: the per-kind re-trial execution pack is built and simulated — the evidence pipeline this machine waits on; no trial runs yet, so nothing here changes."
   },
   {
-   "name": "Engine trial \u2014 is Nod good enough?",
+   "name": "Engine trial — is Nod good enough?",
    "status": "done",
    "owner": "Server lane (VM operator)",
    "when": "Dec 3",
    "note": "Verdict in. Nod cannot run here: the container runtime it needs was never built, no ready-made version exists, and building it does not fit this machine. Its vault and trust parts are already ours. Goose, a single-file engine, ran both proof tasks first try: the pricing brief complete (the PDF came out as plain text - this machine had no PDF tools; that gap is being closed) and the birthday card made, exact words, navy and gold. Goose is the engine Wave 3 wires in."
   },
   {
-   "name": "Wave 3 \u2014 the big build-ins",
+   "name": "Wave 3 — the big build-ins",
    "status": "part",
-   "owner": "Muse build lanes \u00b7 Grok Build (coding worker, on trial) \u00b7 Claude (heart)",
+   "owner": "Muse build lanes · Grok Build (coding worker, on trial) · Claude (heart)",
    "when": "Next",
-   "note": "The engine is Goose: chosen Dec 3 and proven the same evening on the two trial tasks. Since then the build-ins have landed as finished, test-verified bundles in our own code: the Goose engine wiring (built on its own branch, independent review passed, ships switched OFF, not yet installed); the safety layer (trust adapter, 86/86 tests, cleared for wiring) plus the bridge bundle (36/36) supplying its message marking and job ids, with the safety-wiring bundle now building the join; the memory ledger (89/89); the browser adapter (119/119, against stand-ins \u2014 real-vendor finishing runbook written); the eval harness (51/51, 48-task bank encoded) plus the re-trial execution pack (built and simulated, hard stop ~$157); and the best-of image stack (79 passed, 0 failed). A cross-check of the bundles against each other (Dec 4) found 24 interface mismatches, 5 blocking \u2014 every one has a named fix already fed into the wiring lanes. The install itself changed shape on the machine reads: the base layer was already installed Dec 1 and the live relay serves two brains (Haiku and Sonnet), so Goose will be MERGED onto the live files, never written over them; the install bundle (core-d172) is being built on the live files, hash-verified at every step. At the live per-call worst case (29.4912\u00a2) the engine gets 9 reserved calls per job inside the 276\u00a2 ceiling \u2014 stated plainly, per Claude's recommendation. Still owed after the install: the machine-side finishing (browser vendor fit, real OCR/Typst runs, one smoke call per image door), the P5 key step in the owner's own hands, and the end-to-end proofs (pack drafted, $4.48 ceiling) before the WhatsApp hold can lift."
+   "note": "The engine is Goose: chosen Dec 3 and proven the same evening on the two trial tasks. Since then the build-ins have landed as finished, test-verified bundles in our own code: the Goose engine wiring (built on its own branch, independent review passed, ships switched OFF, not yet installed); the safety layer (trust adapter, 86/86 tests, cleared for wiring) plus the bridge bundle (36/36) supplying its message marking and job ids, with the safety-wiring bundle now building the join; the memory ledger (89/89); the browser adapter (119/119, against stand-ins — real-vendor finishing runbook written); the eval harness (51/51, 48-task bank encoded) plus the re-trial execution pack (built and simulated, hard stop ~$157); and the best-of image stack (79 passed, 0 failed). A cross-check of the bundles against each other (Dec 4) found 24 interface mismatches, 5 blocking — every one has a named fix already fed into the wiring lanes. The install itself changed shape on the machine reads: the base layer was already installed Dec 1 and the live relay serves two brains (Haiku and Sonnet), so Goose will be MERGED onto the live files, never written over them; the install bundle (core-d172) is being built on the live files, hash-verified at every step. At the live per-call worst case (29.4912¢) the engine gets 9 reserved calls per job inside the 276¢ ceiling — stated plainly, per Claude's recommendation. Still owed after the install: the machine-side finishing (browser vendor fit, real OCR/Typst runs, one smoke call per image door), the P5 key step in the owner's own hands, and the end-to-end proofs (pack drafted, $4.48 ceiling) before the WhatsApp hold can lift."
   }
  ],
  "built_not_live": {
@@ -1191,8 +1191,81 @@
    "Role separation (authority-in-context)",
    "Data-retention schedule + deletion-propagation acceptance test",
    "Quantified launch gates",
-   "Knows you \u2014 your life, people, preferences",
+   "Knows you — your life, people, preferences",
    "Multi-site errands end-to-end"
+  ]
+ },
+ "landed": {
+  "count": 17,
+  "items": [
+   {
+    "name": "Two-factor (OTP) extraction",
+    "note": "PyOTP, OTPAuth and otplib copied into our tree with licences kept; 25 tests passed; secret-scan clean. Awaiting install into the bridge."
+   },
+   {
+    "name": "Backup system (restic)",
+    "note": "Picked over Kopia and proven locally: a backup of the ledger copy restored byte-for-byte, 45 of 45 files hash-identical. Runbook written; off-machine target decided: Backblaze B2 with Claude's four conditions."
+   },
+   {
+    "name": "Secret-scan gate",
+    "note": "gitleaks set up and verified; the extraction, ledger and trust-adapter trees scanned — zero real secrets. The scan is now a standing gate for every future extraction."
+   },
+   {
+    "name": "Harvest completion",
+    "note": "All five missing sources found; the last clones landed (Bifrost, letta-code, Qwen3-VL). Infisical failed on transport twice and stays a recorded follow-up; it is reference-only."
+   },
+   {
+    "name": "Verification pass + flip checklist",
+    "note": "Every local suite re-run fresh; all recorded counts reproduced exactly. The flip checklist names the exact event that moves each built item to done."
+   },
+   {
+    "name": "Crawl4AI integration design (Grok)",
+    "note": "Library mode behind Milan's browser door, reusing the live session; the self-hosted Docker server is skipped."
+   },
+   {
+    "name": "Browser Use 1.0.11 verified (Grok)",
+    "note": "The release and its exact commit were double-sourced against the Lane D runbook before any machine work."
+   },
+   {
+    "name": "Hebrew voice stack (Grok + Gemini)",
+    "note": "Voice-in: faster-whisper running ivrit.ai's Hebrew-tuned model. Voice-out: BlueTTS. SenseVoice is out — its released model has no Hebrew."
+   },
+   {
+    "name": "Image model comparison (Gemini)",
+    "note": "Ideogram, Qwen-Image, FLUX and Recraft compared on price and exact-text quality, with routing picks per job type for the best-of pool."
+   },
+   {
+    "name": "VERITY catalog draft + mapping",
+    "note": "ChatGPT's record schema (provider claims, verified configuration, Milan's own evidence kept separate); Claude mapped it onto our existing stores as one design, not a second store."
+   },
+   {
+    "name": "AUDR cost-record comparison",
+    "note": "Our per-job cost records compared field by field against the AUDR open standard and aligned where it fits."
+   },
+   {
+    "name": "Event-schema design",
+    "note": "Delivered by Claude (commit d79b221) with the egress-header finding that became the header-allowlist bundle."
+   },
+   {
+    "name": "Semantic-router pre-router design (Lane B)",
+    "note": "A local pre-router in front of the classifier for confident low-risk intents, starting in shadow mode; it never touches authority or approvals."
+   },
+   {
+    "name": "Browser driver evaluation (Lane B)",
+    "note": "Keep Milan's own adapter as the contract; Playwright MCP as the driver under it; Chrome DevTools MCP not adopted (it sends usage statistics to Google by default)."
+   },
+   {
+    "name": "Memory cutover bundle",
+    "note": "Built and rehearsed end-to-end on a fresh mock — every phase passed, through the Family canary and the final verify. Ready for the machine; the cutover itself waits for the architect's order."
+   },
+   {
+    "name": "Safety Phase 1 build (core-d176)",
+    "note": "Built about 8.5 hours early; the two-account proof passed 57 of 57 on both Python versions against the real bridge and the real service. In independent review; install and the proof window follow it."
+   },
+   {
+    "name": "Gateway timeout + re-trial machine facts",
+    "note": "R7b settled: the run timeout is agents.defaults.timeoutSeconds, unset today (48-hour default). Day-0 reads complete: door services, spend-counter path and field, the Fable model pin, and a healthy live score sheet."
+   }
   ]
  }
 }
