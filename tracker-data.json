@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:53:34.000Z",
+  "generated_at": "2026-12-07T22:17:01.000Z",
   "generated_at_label": "Dec 7, 2026",
   "counts": {
     "done": 29,
@@ -1132,7 +1132,7 @@
         {
           "status": "part",
           "name": "Quantified launch gates",
-          "note": "Proof could not run in Visit 5: the canonical launch-gate task bank file is not on the machine. It exists in the build records; uploading it and running the gate is queued in the next visit (run capped at $5.00, approved).",
+          "note": "The task bank is now on the machine and verified (Visit 6, Dec 7). The gate still cannot run: no gate-runner harness exists yet — building it is commissioned (stratified sampling, citation-match scoring, two-scorer agreement with adjudication). The run itself is capped at $5.00, approved.",
           "when": "December"
         },
         {
