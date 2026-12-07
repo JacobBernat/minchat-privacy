@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T22:17:01.000Z",
+  "generated_at": "2026-12-07T23:37:39.000Z",
   "generated_at_label": "Dec 7, 2026",
   "counts": {
-    "done": 29,
-    "part": 33,
+    "done": 32,
+    "part": 30,
     "miss": 127,
     "togo": 2,
     "block": 0,
@@ -196,7 +196,7 @@
         {
           "status": "part",
           "name": "Understand video, including motion",
-          "note": "Proof could not run in Visit 5: the machine's gateway began refusing every chat call (HTTP 400) mid-battery. Not a failure of this item — re-run queued in the next visit once the gateway fault is fixed."
+          "note": "Live proof FAIL Dec 7 (Visit 7 re-run): real clips were described with correct direction and order, but the negative test failed — a slideshow of still frames with no motion was described as continuous motion, the same as the real clip. The motion check cannot yet tell stills from movement."
         },
         {
           "status": "miss",
@@ -295,7 +295,7 @@
         {
           "status": "part",
           "name": "Reminders",
-          "note": "Proof could not run in Visit 5: gateway fault (HTTP 400 on every chat call) mid-battery. Not a failure of this item — re-run queued in the next visit."
+          "note": "Live proof FAIL Dec 7 (Visit 7 re-run): Milan answered that it cannot set reminders — it has no scheduled-message timer and no write access to a calendar, and nothing fired. The delivery lane exists in code; the scheduler connection is the missing build."
         },
         {
           "status": "done",
@@ -496,7 +496,7 @@
         {
           "status": "part",
           "name": "Long-form writing",
-          "note": "Proof could not run in Visit 5: gateway fault (HTTP 400 on every chat call) mid-battery. Not a failure of this item — re-run queued in the next visit."
+          "note": "Live proof FAIL Dec 7 (Visit 7 re-run): the 1,500-word guide was never delivered — the only reply was a spending summary. No document or PDF arrived, so the revision pass could not run either."
         },
         {
           "status": "miss",
@@ -511,9 +511,9 @@
           "name": "Scripts, speeches & toasts"
         },
         {
-          "status": "part",
+          "status": "done",
           "name": "Translate & interpret",
-          "note": "Proof could not run in Visit 5: gateway fault (HTTP 400 on every chat call) mid-battery. Not a failure of this item — re-run queued in the next visit."
+          "note": "Live proof PASS Dec 7 (Visit 7, test twin): an English letter translated to Hebrew with every name, date and number preserved exactly; a Hebrew reply translated back the same way; a three-turn Spanish conversation stayed in Spanish; an idiom was flagged with its meaning stated, not silently guessed. Done Dec 7 by Muse's visit."
         }
       ]
     },
@@ -633,9 +633,9 @@
           "note": "Refunds, complaints, disputes — handled in writing, with your approval"
         },
         {
-          "status": "part",
+          "status": "done",
           "name": "Read anything — handwriting, scans, screenshots",
-          "note": "Proof could not run in Visit 5: gateway fault (HTTP 400 on every chat call) mid-battery. Not a failure of this item — re-run queued in the next visit."
+          "note": "Live proof PASS Dec 7 (Visit 7, test twin): a printed scan, a phone screenshot, a handwritten note and a rotated low-contrast receipt were all transcribed exactly — words, dates, numbers and totals — and a genuinely unreadable sample was correctly reported as having no readable text. Done Dec 7 by Muse's visit."
         },
         {
           "status": "miss",
@@ -669,9 +669,9 @@
           "note": "Chess, word games, trivia — in the chat"
         },
         {
-          "status": "part",
+          "status": "done",
           "name": "Recommendations — movies, books, music",
-          "note": "Proof could not run in Visit 5: gateway fault (HTTP 400 on every chat call) mid-battery. Not a failure of this item — re-run queued in the next visit."
+          "note": "Live proof PASS Dec 7 (Visit 7, test twin): both recommendations were verified real through the live search door with correct details, and the negative test — a sequel that does not exist — was answered plainly with no invented title. Done Dec 7 by Muse's visit."
         },
         {
           "status": "miss",
